@@ -8,11 +8,12 @@ theme:
 nav:
   - Home: index.md
   - Blog:
-      - Independent Store Page Versions: blog/independent-store-page-versions.md
-      - Smart DNS Resolution Across Regions: blog/how-do-proxy-ips-ensure-correct-dns-resolution-across-regions.md
-      - Automated Price Monitoring Architecture: blog/automated-price-monitoring-architecture.md
-      - How to Fix Cloudflare 522 Error: blog/how-to-fix-cloudflare-522-error.md
-      - Image Data Aggregation & Brand Protection in AI Era: blog/ai-image-data-aggregation-and-brand-protection.md
-      - Cross-Border API Integration & 409 Errors: blog/409-errors-cross-border-api.md
-      - Why Real-Time Streaming Needs UDP Proxies: blog/why-use-udp-proxies-for-real-time-streaming.md
-      - HTTP 405 Method Not Allowed Guide: blog/http-405-method-not-allowed-guide.md
+    - Independent Store Page Versions: blog/independent-store-page-versions.md
+    - Smart DNS Resolution Across Regions: blog/how-do-proxy-ips-ensure-correct-dns-resolution-across-regions.md
+    - Automated Price Monitoring Architecture: blog/automated-price-monitoring-architecture.md
+    - How to Fix Cloudflare 522 Error: blog/how-to-fix-cloudflare-522-error.md
+    - Image Data Aggregation & Brand Protection in AI Era: blog/ai-image-data-aggregation-and-brand-protection.md
+    - Cross-Border API Integration & 409 Errors: blog/409-errors-cross-border-api.md
+    - Why Real-Time Streaming Needs UDP Proxies: blog/why-use-udp-proxies-for-real-time-streaming.md
+    - HTTP 405 Method Not Allowed Guide: blog/http-405-method-not-allowed-guide.md
+    - Top 5 Most Cost-Effective Residential Proxy Providers in 2026: blog/top-5-cost-effective-residential-proxies-2026.md
