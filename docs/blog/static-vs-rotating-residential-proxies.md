@@ -74,7 +74,7 @@ For large-scale public web data collection, where concurrent requests can reach 
 
 In real-world global business operations, many mature teams do not rely exclusively on one type of proxy. Instead, they adopt a hybrid architecture combining static and rotating residential resources.
 
-[B2Proxy](https://www.b2proxy.com/?utm_t=1&utm_i=159) provides compliant proxy infrastructure for global businesses and developers, covering more than 195 countries and regions. With support for HTTP/HTTPS and SOCKS5 protocols, the platform enables teams to manage both proxy types within a unified environment.
+[B2Proxy](https://www.b2proxy.com/?utm_t=1&utm_i=159) provides compliant proxy infrastructure for global businesses and developers, covering more than 195 countries and regions. With support for HTTP and SOCKS5 protocols, the platform enables teams to manage both proxy types within a unified environment.
 
 ### Dedicated Static Residential Proxies
 
